@@ -1,0 +1,425 @@
+fileFormatVersion: 2
+guid: 952693579cac4c04289c7b210b13dc14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5498705101797193710
+    second: MeleeEnemy_0
+  - first:
+      213: -7585980646557822788
+    second: MeleeEnemy_1
+  - first:
+      213: 7032776995095207578
+    second: MeleeEnemy_2
+  - first:
+      213: 7643601575234526052
+    second: MeleeEnemy_3
+  - first:
+      213: -2013582889988925882
+    second: MeleeEnemy_4
+  - first:
+      213: 460513817859988885
+    second: MeleeEnemy_5
+  - first:
+      213: 8749127199558870622
+    second: MeleeEnemy_6
+  - first:
+      213: 8876514246332082485
+    second: MeleeEnemy_7
+  - first:
+      213: -7495787921154197061
+    second: MeleeEnemy_8
+  - first:
+      213: 764758202549012066
+    second: MeleeEnemy_9
+  - first:
+      213: 717271044908047801
+    second: MeleeEnemy_10
+  - first:
+      213: -1505066717915710589
+    second: MeleeEnemy_11
+  - first:
+      213: -5831716170688574742
+    second: MeleeEnemy_12
+  - first:
+      213: -7813333076357158325
+    second: MeleeEnemy_13
+  - first:
+      213: -55258080137946472
+    second: MeleeEnemy_14
+  - first:
+      213: 7207017205834220959
+    second: MeleeEnemy_15
+  - first:
+      213: 1150728813107166207
+    second: MeleeEnemy_16
+  - first:
+      213: -557743914103807509
+    second: MeleeEnemy_17
+  - first:
+      213: 702029202015229977
+    second: MeleeEnemy_18
+  - first:
+      213: -2992795888649554860
+    second: MeleeEnemy_19
+  - first:
+      213: -2110332033121215909
+    second: MeleeEnemy_20
+  - first:
+      213: 6904619625704834439
+    second: MeleeEnemy_21
+  - first:
+      213: 5334355042419649330
+    second: MeleeEnemy_22
+  - first:
+      213: 6070489966453491373
+    second: MeleeEnemy_23
+  - first:
+      213: 2995283450919368669
+    second: MeleeEnemy_24
+  - first:
+      213: -274478221214335481
+    second: MeleeEnemy_25
+  - first:
+      213: 4040176160436007342
+    second: MeleeEnemy_26
+  - first:
+      213: 4717045628492272931
+    second: MeleeEnemy_27
+  - first:
+      213: -8312566167118032856
+    second: MeleeEnemy_28
+  - first:
+      213: -1615311072154173381
+    second: MeleeEnemy_29
+  - first:
+      213: -2738415176550073056
+    second: MeleeEnemy_30
+  - first:
+      213: -2781794567479561987
+    second: MeleeEnemy_31
+  - first:
+      213: -1379081433832333312
+    second: MeleeEnemy_32
+  - first:
+      213: -3274586154822347401
+    second: MeleeEnemy_33
+  - first:
+      213: -3803742435833514265
+    second: MeleeEnemy_34
+  - first:
+      213: -6907069804947714563
+    second: MeleeEnemy_35
+  - first:
+      213: 8473033576445089481
+    second: MeleeEnemy_36
+  - first:
+      213: -4106311440039111501
+    second: MeleeEnemy_37
+  - first:
+      213: -4286307085615066679
+    second: MeleeEnemy_38
+  - first:
+      213: 720921835783132264
+    second: MeleeEnemy_39
+  - first:
+      213: -6195122613694350479
+    second: MeleeEnemy_40
+  - first:
+      213: -6564363772543835352
+    second: MeleeEnemy_41
+  - first:
+      213: -5604163023296576217
+    second: MeleeEnemy_42
+  - first:
+      213: 8905656917648634843
+    second: MeleeEnemy_43
+  - first:
+      213: -5688077187947779172
+    second: MeleeEnemy_44
+  - first:
+      213: -3366509066978353373
+    second: MeleeEnemy_45
+  - first:
+      213: 6179929620001029170
+    second: MeleeEnemy_46
+  - first:
+      213: -734892976518460363
+    second: MeleeEnemy_47
+  - first:
+      213: 3118822061216221209
+    second: MeleeEnemy_48
+  - first:
+      213: -197892306280920808
+    second: MeleeEnemy_49
+  - first:
+      213: -9161824444695011726
+    second: MeleeEnemy_50
+  - first:
+      213: 2373156923237505891
+    second: MeleeEnemy_51
+  - first:
+      213: 8649276759323403059
+    second: MeleeEnemy_52
+  - first:
+      213: 2505492780925203214
+    second: MeleeEnemy_53
+  - first:
+      213: 4728651877621456196
+    second: MeleeEnemy_54
+  - first:
+      213: 163034901334676577
+    second: MeleeEnemy_55
+  - first:
+      213: 9115131744153701355
+    second: MeleeEnemy_56
+  - first:
+      213: -7036417111027248288
+    second: MeleeEnemy_57
+  - first:
+      213: 7989349982080368096
+    second: MeleeEnemy_58
+  - first:
+      213: -1327259067724762682
+    second: MeleeEnemy_59
+  - first:
+      213: -3684842112042772520
+    second: MeleeEnemy_60
+  - first:
+      213: -912239137681522621
+    second: MeleeEnemy_61
+  - first:
+      213: 5724199948120531916
+    second: MeleeEnemy_62
+  - first:
+      213: -5245376437682566293
+    second: MeleeEnemy_63
+  - first:
+      213: 7542265332414747214
+    second: MeleeEnemy_64
+  - first:
+      213: 2536249637054127635
+    second: MeleeEnemy_65
+  - first:
+      213: 6380044744402121049
+    second: MeleeEnemy_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MeleeEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21800c2e7dca0b3b0800000000000000
+      internalID: -5498705101797193710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MeleeEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0dee05bce29b690800000000000000
+      internalID: -7585980646557822788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MeleeEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e50317a61799160800000000000000
+      internalID: 7032776995095207578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MeleeEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b58789227831a60800000000000000
+      internalID: 7643601575234526052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 726d4e0384a22c7469c1d5dd19899795
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MeleeEnemy_0: -5498705101797193710
+      MeleeEnemy_1: -7585980646557822788
+      MeleeEnemy_2: 7032776995095207578
+      MeleeEnemy_3: 7643601575234526052
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

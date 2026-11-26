@@ -1,0 +1,329 @@
+fileFormatVersion: 2
+guid: 1c9c44955118aa4468aa2539a74168a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -861245295744070440
+    second: CorruptedEnemy_0
+  - first:
+      213: 7526432442846125053
+    second: CorruptedEnemy_1
+  - first:
+      213: 2990491664746784301
+    second: CorruptedEnemy_2
+  - first:
+      213: 2452985753319478409
+    second: CorruptedEnemy_3
+  - first:
+      213: 1838473176823535056
+    second: CorruptedEnemy_4
+  - first:
+      213: -825813697188303847
+    second: CorruptedEnemy_5
+  - first:
+      213: 7711172964128602858
+    second: CorruptedEnemy_6
+  - first:
+      213: 8363259787456666983
+    second: CorruptedEnemy_7
+  - first:
+      213: 1273321324707949063
+    second: CorruptedEnemy_8
+  - first:
+      213: -8879035040179198139
+    second: CorruptedEnemy_9
+  - first:
+      213: -4090369355731314823
+    second: CorruptedEnemy_10
+  - first:
+      213: 5214654709910319318
+    second: CorruptedEnemy_11
+  - first:
+      213: -3109247337788663305
+    second: CorruptedEnemy_12
+  - first:
+      213: -1241361409763990743
+    second: CorruptedEnemy_13
+  - first:
+      213: -3779257604551194059
+    second: CorruptedEnemy_14
+  - first:
+      213: 3096602390976144
+    second: CorruptedEnemy_15
+  - first:
+      213: 5750911607881367428
+    second: CorruptedEnemy_16
+  - first:
+      213: -9018983507342114501
+    second: CorruptedEnemy_17
+  - first:
+      213: -8444360188477349241
+    second: CorruptedEnemy_18
+  - first:
+      213: 6736415789514631942
+    second: CorruptedEnemy_19
+  - first:
+      213: -3979741823722698015
+    second: CorruptedEnemy_20
+  - first:
+      213: 8485804062698496163
+    second: CorruptedEnemy_21
+  - first:
+      213: -3235259686200861455
+    second: CorruptedEnemy_22
+  - first:
+      213: -34904593541854920
+    second: CorruptedEnemy_23
+  - first:
+      213: -8555071526315986240
+    second: CorruptedEnemy_24
+  - first:
+      213: -6194446387942248092
+    second: CorruptedEnemy_25
+  - first:
+      213: -3916091157235340778
+    second: CorruptedEnemy_26
+  - first:
+      213: 4271603665426902932
+    second: CorruptedEnemy_27
+  - first:
+      213: 3400485157642576872
+    second: CorruptedEnemy_28
+  - first:
+      213: 5957205262281760575
+    second: CorruptedEnemy_29
+  - first:
+      213: -4764146559887857250
+    second: CorruptedEnemy_30
+  - first:
+      213: 7148753041408995623
+    second: CorruptedEnemy_31
+  - first:
+      213: 6126393316992906075
+    second: CorruptedEnemy_32
+  - first:
+      213: 4860271510958059454
+    second: CorruptedEnemy_33
+  - first:
+      213: -7813759165347909173
+    second: CorruptedEnemy_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CorruptedEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcc2b277fd3c04f0800000000000000
+      internalID: -861245295744070440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb91d51e62437860800000000000000
+      internalID: 7526432442846125053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26aff4235c508920800000000000000
+      internalID: 2990491664746784301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98493b1db81ca0220800000000000000
+      internalID: 2452985753319478409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 330863cc015c60d418bd0eac87a5a400
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CorruptedEnemy_0: -861245295744070440
+      CorruptedEnemy_1: 7526432442846125053
+      CorruptedEnemy_2: 2990491664746784301
+      CorruptedEnemy_3: 2452985753319478409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

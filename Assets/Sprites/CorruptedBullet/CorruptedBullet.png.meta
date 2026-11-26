@@ -1,0 +1,476 @@
+fileFormatVersion: 2
+guid: a94a32dd9c4c7d64db2a911204a03c4f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5936880845838406350
+    second: CorruptedBullet_0
+  - first:
+      213: 7524099528523283026
+    second: CorruptedBullet_1
+  - first:
+      213: 581318742618380186
+    second: CorruptedBullet_2
+  - first:
+      213: -3485826725889084321
+    second: CorruptedBullet_3
+  - first:
+      213: 2035091671612000026
+    second: CorruptedBullet_4
+  - first:
+      213: 8647382514110819504
+    second: CorruptedBullet_5
+  - first:
+      213: 7730582442098940435
+    second: CorruptedBullet_6
+  - first:
+      213: -6110484779069248423
+    second: CorruptedBullet_7
+  - first:
+      213: -7143141069285267737
+    second: CorruptedBullet_8
+  - first:
+      213: -6774680594485717379
+    second: CorruptedBullet_9
+  - first:
+      213: 1342374728131278672
+    second: CorruptedBullet_10
+  - first:
+      213: 7767797230563122533
+    second: CorruptedBullet_11
+  - first:
+      213: 137467848454079402
+    second: CorruptedBullet_12
+  - first:
+      213: -6431811308163212514
+    second: CorruptedBullet_13
+  - first:
+      213: 3086861418649697445
+    second: CorruptedBullet_14
+  - first:
+      213: -60918996202824943
+    second: CorruptedBullet_15
+  - first:
+      213: 1324971629728288623
+    second: CorruptedBullet_16
+  - first:
+      213: 5351599408409937464
+    second: CorruptedBullet_17
+  - first:
+      213: 452433140861844565
+    second: CorruptedBullet_18
+  - first:
+      213: 3927058502098726671
+    second: CorruptedBullet_19
+  - first:
+      213: -7261635454432397608
+    second: CorruptedBullet_20
+  - first:
+      213: -7882676023625338366
+    second: CorruptedBullet_21
+  - first:
+      213: 5455595928374069703
+    second: CorruptedBullet_22
+  - first:
+      213: -4445045170527154636
+    second: CorruptedBullet_23
+  - first:
+      213: 2609996710487725433
+    second: CorruptedBullet_24
+  - first:
+      213: 292589880876162195
+    second: CorruptedBullet_25
+  - first:
+      213: 7710991723881025603
+    second: CorruptedBullet_26
+  - first:
+      213: 1698883145617571388
+    second: CorruptedBullet_27
+  - first:
+      213: -8220728800774621608
+    second: CorruptedBullet_28
+  - first:
+      213: 588485938968826930
+    second: CorruptedBullet_29
+  - first:
+      213: 5720020191749015420
+    second: CorruptedBullet_30
+  - first:
+      213: -5220285183896441169
+    second: CorruptedBullet_31
+  - first:
+      213: -7998675174466374964
+    second: CorruptedBullet_32
+  - first:
+      213: 4204597558081680305
+    second: CorruptedBullet_33
+  - first:
+      213: 3418115943353948437
+    second: CorruptedBullet_34
+  - first:
+      213: 2248437397727034946
+    second: CorruptedBullet_35
+  - first:
+      213: -42928117048834644
+    second: CorruptedBullet_36
+  - first:
+      213: -436619865950318092
+    second: CorruptedBullet_37
+  - first:
+      213: -8034234200655062114
+    second: CorruptedBullet_38
+  - first:
+      213: -2317909202933947346
+    second: CorruptedBullet_39
+  - first:
+      213: -6216360756652280152
+    second: CorruptedBullet_40
+  - first:
+      213: -7198464329944917842
+    second: CorruptedBullet_41
+  - first:
+      213: 299102245711237301
+    second: CorruptedBullet_42
+  - first:
+      213: -577844918411486366
+    second: CorruptedBullet_43
+  - first:
+      213: 2979309367554111841
+    second: CorruptedBullet_44
+  - first:
+      213: 1537095396463656850
+    second: CorruptedBullet_45
+  - first:
+      213: -4669986455087676168
+    second: CorruptedBullet_46
+  - first:
+      213: -122504015483391181
+    second: CorruptedBullet_47
+  - first:
+      213: 5217398832220197423
+    second: CorruptedBullet_48
+  - first:
+      213: -9079485547629586169
+    second: CorruptedBullet_49
+  - first:
+      213: 1868612522712208729
+    second: CorruptedBullet_50
+  - first:
+      213: 9141702099025104011
+    second: CorruptedBullet_51
+  - first:
+      213: 6011012695025729556
+    second: CorruptedBullet_52
+  - first:
+      213: 6414679510343470533
+    second: CorruptedBullet_53
+  - first:
+      213: 6585760002995745743
+    second: CorruptedBullet_54
+  - first:
+      213: -4704139512902382812
+    second: CorruptedBullet_55
+  - first:
+      213: -44600974418172586
+    second: CorruptedBullet_56
+  - first:
+      213: -6661810539827678094
+    second: CorruptedBullet_57
+  - first:
+      213: -1205610321297386030
+    second: CorruptedBullet_58
+  - first:
+      213: 4999128412223902159
+    second: CorruptedBullet_59
+  - first:
+      213: -297754438683025636
+    second: CorruptedBullet_60
+  - first:
+      213: -6064202313088388289
+    second: CorruptedBullet_61
+  - first:
+      213: -2662201870232239981
+    second: CorruptedBullet_62
+  - first:
+      213: 2062021204621504
+    second: CorruptedBullet_63
+  - first:
+      213: -498718125942447212
+    second: CorruptedBullet_64
+  - first:
+      213: 4350116882106396512
+    second: CorruptedBullet_65
+  - first:
+      213: -6891572164569562467
+    second: CorruptedBullet_66
+  - first:
+      213: -3703729325689379436
+    second: CorruptedBullet_67
+  - first:
+      213: -8362322988754665206
+    second: CorruptedBullet_68
+  - first:
+      213: -6945015280635513828
+    second: CorruptedBullet_69
+  - first:
+      213: -3065223394440384197
+    second: CorruptedBullet_70
+  - first:
+      213: -222321568836866591
+    second: CorruptedBullet_71
+  - first:
+      213: -1816624770106265347
+    second: CorruptedBullet_72
+  - first:
+      213: 8356681301026451858
+    second: CorruptedBullet_73
+  - first:
+      213: 932525107043180289
+    second: CorruptedBullet_74
+  - first:
+      213: 2337883560096646590
+    second: CorruptedBullet_75
+  - first:
+      213: -8343137513583146412
+    second: CorruptedBullet_76
+  - first:
+      213: 449874095675619351
+    second: CorruptedBullet_77
+  - first:
+      213: 8163798417259118608
+    second: CorruptedBullet_78
+  - first:
+      213: -4889854056408600099
+    second: CorruptedBullet_79
+  - first:
+      213: -2865691056560588098
+    second: CorruptedBullet_80
+  - first:
+      213: -5346879457559197980
+    second: CorruptedBullet_81
+  - first:
+      213: -2782073541963749623
+    second: CorruptedBullet_82
+  - first:
+      213: -7502992349207203903
+    second: CorruptedBullet_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CorruptedBullet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2d402aca9046250800000000000000
+      internalID: 5936880845838406350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedBullet_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a705428a8fa6860800000000000000
+      internalID: 7524099528523283026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedBullet_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a979b030152411800800000000000000
+      internalID: 581318742618380186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptedBullet_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5471debf0bdf9fc0800000000000000
+      internalID: -3485826725889084321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 45812728b734c4a40a154c50149c7239
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CorruptedBullet_0: 5936880845838406350
+      CorruptedBullet_1: 7524099528523283026
+      CorruptedBullet_2: 581318742618380186
+      CorruptedBullet_3: -3485826725889084321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

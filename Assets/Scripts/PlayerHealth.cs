@@ -1,51 +1,119 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 
 public class PlayerHealth : MonoBehaviour
 {
     [Header("체력 설정")]
     public int maxHealth = 5;
-    private int currentHealth;
-
-    [Header("무적 시간")]
+    public int currentHealth;
     public float invincibleTime = 1f;
-    private bool isInvincible = false;
 
-    private SpriteRenderer spriteRenderer;
-    private UIManager uiManager;
+    [Header("피격 효과")]
+    public SpriteRenderer spriteRenderer;
+    public Color hitColor = Color.red;
+    public float hitFlashDuration = 0.6f;
+    public float hitFlashInterval = 0.1f;
+
+    [Header("카메라 흔들림")]
+    public CameraShake cameraShake;
+
+    [Header("넉백 설정")]
+    public float knockbackSpeed = 5f;
+    public float knockbackDuration = 0.15f;
+
+    [Header("UI")]
+    public TextMeshProUGUI hpText;
+
+    // 새로 추가한 체력 게이지
+    public Image hpFillImage;
+
+    public GameOverManager gameOverManager;
+
+    private float invincibleTimer = 0f;
+    private bool isDead = false;
+    private Color originalColor;
+    private Coroutine hitFlashCoroutine;
+
+    private Rigidbody2D rb;
+    private Vector2 knockbackDirection;
+    private float knockbackTimer = 0f;
+
+    public bool IsKnockedBack
+    {
+        get { return knockbackTimer > 0f; }
+    }
+
+    void Awake()
+    {
+        if (spriteRenderer == null)
+            spriteRenderer = GetComponent<SpriteRenderer>();
+
+        if (spriteRenderer != null)
+            originalColor = spriteRenderer.color;
+
+        if (cameraShake == null && Camera.main != null)
+            cameraShake = Camera.main.GetComponent<CameraShake>();
+
+        rb = GetComponent<Rigidbody2D>();
+    }
 
     void Start()
     {
         currentHealth = maxHealth;
+        UpdateHPUI();
+    }
 
-        spriteRenderer = GetComponent<SpriteRenderer>();
+    void Update()
+    {
+        if (invincibleTimer > 0f)
+            invincibleTimer -= Time.deltaTime;
+    }
 
-        uiManager = FindAnyObjectByType<UIManager>();
+    void FixedUpdate()
+    {
+        if (isDead || knockbackTimer <= 0f)
+            return;
 
-        if (uiManager != null)
+        knockbackTimer -= Time.fixedDeltaTime;
+
+        if (rb != null)
         {
-            uiManager.UpdateHP(currentHealth, maxHealth);
+            rb.linearVelocity =
+                knockbackDirection * knockbackSpeed;
         }
 
-        Debug.Log("플레이어 체력: " + currentHealth);
+        if (knockbackTimer <= 0f)
+        {
+            knockbackTimer = 0f;
+
+            if (rb != null)
+                rb.linearVelocity = Vector2.zero;
+        }
     }
 
     public void TakeDamage(int damage)
     {
-        if (isInvincible) return;
+        TakeDamage(damage, Vector2.zero);
+    }
+
+    public void TakeDamage(
+        int damage,
+        Vector2 hitDirection
+    )
+    {
+        if (isDead) return;
+        if (invincibleTimer > 0f) return;
+        if (damage <= 0) return;
 
         currentHealth -= damage;
+        currentHealth = Mathf.Max(currentHealth, 0);
 
-        if (currentHealth < 0)
-        {
-            currentHealth = 0;
-        }
+        UpdateHPUI();
 
-        Debug.Log("플레이어 현재 체력: " + currentHealth);
-
-        if (uiManager != null)
-        {
-            uiManager.UpdateHP(currentHealth, maxHealth);
-        }
+        if (cameraShake != null)
+            cameraShake.Shake();
 
         if (currentHealth <= 0)
         {
@@ -53,51 +121,112 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
-        StartCoroutine(InvincibleCoroutine());
+        invincibleTimer = invincibleTime;
+
+        if (hitDirection.sqrMagnitude > 0.001f)
+        {
+            knockbackDirection = hitDirection.normalized;
+            knockbackTimer = knockbackDuration;
+        }
+
+        if (hitFlashCoroutine != null)
+            StopCoroutine(hitFlashCoroutine);
+
+        hitFlashCoroutine = StartCoroutine(HitFlash());
     }
 
-    System.Collections.IEnumerator InvincibleCoroutine()
+    IEnumerator HitFlash()
     {
-        isInvincible = true;
+        if (spriteRenderer == null)
+            yield break;
 
-        float timer = 0f;
+        float elapsed = 0f;
 
-        while (timer < invincibleTime)
+        while (elapsed < hitFlashDuration)
         {
-            if (spriteRenderer != null)
-            {
-                spriteRenderer.enabled = !spriteRenderer.enabled;
-            }
+            spriteRenderer.color = hitColor;
+            yield return new WaitForSeconds(hitFlashInterval);
 
-            timer += 0.1f;
+            spriteRenderer.color = originalColor;
+            yield return new WaitForSeconds(hitFlashInterval);
 
-            yield return new WaitForSeconds(0.1f);
+            elapsed += hitFlashInterval * 2f;
         }
 
-        if (spriteRenderer != null)
+        spriteRenderer.color = originalColor;
+        hitFlashCoroutine = null;
+    }
+
+    public void IncreaseMaxHealth(int amount)
+    {
+        if (isDead) return;
+        if (amount <= 0) return;
+
+        maxHealth += amount;
+        currentHealth += amount;
+
+        UpdateHPUI();
+    }
+
+    public void Heal(int amount)
+    {
+        if (isDead) return;
+        if (amount <= 0) return;
+
+        currentHealth = Mathf.Min(
+            currentHealth + amount,
+            maxHealth
+        );
+
+        UpdateHPUI();
+    }
+
+    public bool IsFullHealth()
+    {
+        return currentHealth >= maxHealth;
+    }
+
+    void UpdateHPUI()
+    {
+        // 기존 HP 텍스트 기능 유지
+        if (hpText != null)
         {
-            spriteRenderer.enabled = true;
+            hpText.text =
+                "HP : " + currentHealth + " / " + maxHealth;
         }
 
-        isInvincible = false;
+        // 새로 추가한 이미지 체력바
+        if (hpFillImage != null)
+        {
+            hpFillImage.fillAmount =
+                maxHealth > 0
+                    ? Mathf.Clamp01((float)currentHealth / maxHealth)
+                    : 0f;
+        }
     }
 
     void Die()
     {
-        Debug.Log("플레이어 사망");
+        if (isDead) return;
 
-        if (uiManager != null)
+        isDead = true;
+        knockbackTimer = 0f;
+
+        if (hitFlashCoroutine != null)
         {
-            uiManager.ShowGameOver();
+            StopCoroutine(hitFlashCoroutine);
+            hitFlashCoroutine = null;
         }
 
-        GameManager gameManager =
-            FindAnyObjectByType<GameManager>();
+        if (spriteRenderer != null)
+            spriteRenderer.color = originalColor;
 
-        if (gameManager != null)
-        {
-            gameManager.GameOver();
-        }
+        if (gameOverManager != null)
+            gameOverManager.ShowGameOver();
+        else
+            Debug.LogError(
+                "GameOverManager가 연결되지 않았습니다."
+            );
 
         gameObject.SetActive(false);
     }

@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: c637933aa11cf12428d9b2f0214c89dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 631800901226193283
+    second: ChargerEnemy_0
+  - first:
+      213: 8629791056670069948
+    second: ChargerEnemy_1
+  - first:
+      213: 1548608069064339199
+    second: ChargerEnemy_2
+  - first:
+      213: -7028919302457854196
+    second: ChargerEnemy_3
+  - first:
+      213: -3448819570346791890
+    second: ChargerEnemy_4
+  - first:
+      213: 5505318230474785456
+    second: ChargerEnemy_5
+  - first:
+      213: -1573423869703204463
+    second: ChargerEnemy_6
+  - first:
+      213: -9002228052792193429
+    second: ChargerEnemy_7
+  - first:
+      213: 5454473196408145008
+    second: ChargerEnemy_8
+  - first:
+      213: 8713196778719229588
+    second: ChargerEnemy_9
+  - first:
+      213: -3581182691709674898
+    second: ChargerEnemy_10
+  - first:
+      213: 6816824625782142447
+    second: ChargerEnemy_11
+  - first:
+      213: -9044318897234110296
+    second: ChargerEnemy_12
+  - first:
+      213: 6915770280071225040
+    second: ChargerEnemy_13
+  - first:
+      213: 3915894688287950724
+    second: ChargerEnemy_14
+  - first:
+      213: 6655721157026370153
+    second: ChargerEnemy_15
+  - first:
+      213: -6104551968841785891
+    second: ChargerEnemy_16
+  - first:
+      213: -7392152075120401084
+    second: ChargerEnemy_17
+  - first:
+      213: -641237639491627966
+    second: ChargerEnemy_18
+  - first:
+      213: -9186270635301916164
+    second: ChargerEnemy_19
+  - first:
+      213: 6088587702275020855
+    second: ChargerEnemy_20
+  - first:
+      213: -1922254277387900116
+    second: ChargerEnemy_21
+  - first:
+      213: -3110370114356227306
+    second: ChargerEnemy_22
+  - first:
+      213: 604919218689185943
+    second: ChargerEnemy_23
+  - first:
+      213: -2608705723757109670
+    second: ChargerEnemy_24
+  - first:
+      213: -8940083207086531828
+    second: ChargerEnemy_25
+  - first:
+      213: 7268071487540629193
+    second: ChargerEnemy_26
+  - first:
+      213: -5881628967180780511
+    second: ChargerEnemy_27
+  - first:
+      213: -6241141949495188890
+    second: ChargerEnemy_28
+  - first:
+      213: 4061347761245846073
+    second: ChargerEnemy_29
+  - first:
+      213: 4128231331594029063
+    second: ChargerEnemy_30
+  - first:
+      213: -3315789320885936598
+    second: ChargerEnemy_31
+  - first:
+      213: 3578573874039743334
+    second: ChargerEnemy_32
+  - first:
+      213: 7907871875955674128
+    second: ChargerEnemy_33
+  - first:
+      213: 8097842121212619126
+    second: ChargerEnemy_34
+  - first:
+      213: 46288931473049346
+    second: ChargerEnemy_35
+  - first:
+      213: -3538464753814735335
+    second: ChargerEnemy_36
+  - first:
+      213: 1563515282682586492
+    second: ChargerEnemy_37
+  - first:
+      213: -186407797926519920
+    second: ChargerEnemy_38
+  - first:
+      213: -6689743530210879951
+    second: ChargerEnemy_39
+  - first:
+      213: 3798352599160769313
+    second: ChargerEnemy_40
+  - first:
+      213: -2999461872323958390
+    second: ChargerEnemy_41
+  - first:
+      213: 7507908172605013861
+    second: ChargerEnemy_42
+  - first:
+      213: -2778356492262305640
+    second: ChargerEnemy_43
+  - first:
+      213: 1535676675722744296
+    second: ChargerEnemy_44
+  - first:
+      213: -3323822814702106268
+    second: ChargerEnemy_45
+  - first:
+      213: 7805930056926880665
+    second: ChargerEnemy_46
+  - first:
+      213: 6467845296854200947
+    second: ChargerEnemy_47
+  - first:
+      213: -3455947968347121068
+    second: ChargerEnemy_48
+  - first:
+      213: -8818479209570347666
+    second: ChargerEnemy_49
+  - first:
+      213: 7464155687533346043
+    second: ChargerEnemy_50
+  - first:
+      213: 1025708690066377413
+    second: ChargerEnemy_51
+  - first:
+      213: 7852826818942471258
+    second: ChargerEnemy_52
+  - first:
+      213: -1680697086461223477
+    second: ChargerEnemy_53
+  - first:
+      213: 393573484268015376
+    second: ChargerEnemy_54
+  - first:
+      213: -4213951317416525660
+    second: ChargerEnemy_55
+  - first:
+      213: -5889400434804127721
+    second: ChargerEnemy_56
+  - first:
+      213: 951444883902494909
+    second: ChargerEnemy_57
+  - first:
+      213: 7646069143967804639
+    second: ChargerEnemy_58
+  - first:
+      213: -4530941811956131830
+    second: ChargerEnemy_59
+  - first:
+      213: -3791944867667097028
+    second: ChargerEnemy_60
+  - first:
+      213: -2696368993864919484
+    second: ChargerEnemy_61
+  - first:
+      213: 3825321949390724530
+    second: ChargerEnemy_62
+  - first:
+      213: -1569215548542585261
+    second: ChargerEnemy_63
+  - first:
+      213: 881618702260495347
+    second: ChargerEnemy_64
+  - first:
+      213: -5065808091734755310
+    second: ChargerEnemy_65
+  - first:
+      213: -1022784752869838754
+    second: ChargerEnemy_66
+  - first:
+      213: 531678403346312743
+    second: ChargerEnemy_67
+  - first:
+      213: -1655747731657816687
+    second: ChargerEnemy_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChargerEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381eb5e729b94c800800000000000000
+      internalID: 631800901226193283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargerEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb499a25e3d23c770800000000000000
+      internalID: 8629791056670069948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargerEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe22ec75d2cd7510800000000000000
+      internalID: 1548608069064339199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargerEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07fc1e9223447e90800000000000000
+      internalID: -7028919302457854196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ecbe2efa55a98af4a8cab2311c8ff211
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ChargerEnemy_0: 631800901226193283
+      ChargerEnemy_1: 8629791056670069948
+      ChargerEnemy_2: 1548608069064339199
+      ChargerEnemy_3: -7028919302457854196
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

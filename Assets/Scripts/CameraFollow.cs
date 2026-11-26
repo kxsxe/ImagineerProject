@@ -2,32 +2,43 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
+    [Header("추적 대상")]
     public Transform target;
-    public float smoothSpeed = 8f;
 
-    private Vector3 offset;
+    [Header("카메라 설정")]
+    public float smoothSpeed = 5f;
+
+    private CameraShake cameraShake;
+    private Vector3 followPosition;
 
     void Start()
     {
-        if (target == null)
-        {
-            Debug.LogError("CameraFollow의 Target에 Player가 연결되지 않았습니다.");
-            return;
-        }
-
-        offset = transform.position - target.position;
+        cameraShake = GetComponent<CameraShake>();
+        followPosition = transform.position;
     }
 
     void LateUpdate()
     {
-        if (target == null) return;
+        if (target == null)
+            return;
 
-        Vector3 targetPosition = target.position + offset;
+        Vector3 targetPosition = new Vector3(
+            target.position.x,
+            target.position.y,
+            followPosition.z
+        );
 
-        transform.position = Vector3.Lerp(
-            transform.position,
+        followPosition = Vector3.Lerp(
+            followPosition,
             targetPosition,
             smoothSpeed * Time.deltaTime
         );
+
+        Vector3 shakeOffset = Vector3.zero;
+
+        if (cameraShake != null)
+            shakeOffset = cameraShake.GetShakeOffset();
+
+        transform.position = followPosition + shakeOffset;
     }
 }

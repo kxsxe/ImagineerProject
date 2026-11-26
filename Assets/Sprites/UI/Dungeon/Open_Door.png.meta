@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: d5f5014a315915c41ae5426187dfe720
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6787440545033480418
+    second: Open_Door_0
+  - first:
+      213: -6571117618196030988
+    second: Open_Door_1
+  - first:
+      213: 2467958852751974620
+    second: Open_Door_2
+  - first:
+      213: 4396222635040081456
+    second: Open_Door_3
+  - first:
+      213: -958282304833188548
+    second: Open_Door_4
+  - first:
+      213: 7488893556312671133
+    second: Open_Door_5
+  - first:
+      213: -244133799234631887
+    second: Open_Door_6
+  - first:
+      213: 5300948364876024774
+    second: Open_Door_7
+  - first:
+      213: -5663620607071394680
+    second: Open_Door_8
+  - first:
+      213: -2799842889078992864
+    second: Open_Door_9
+  - first:
+      213: -2682533694082573342
+    second: Open_Door_10
+  - first:
+      213: 518850079458513581
+    second: Open_Door_11
+  - first:
+      213: -4672754932253557156
+    second: Open_Door_12
+  - first:
+      213: -2373619528701317601
+    second: Open_Door_13
+  - first:
+      213: 7496418845315827573
+    second: Open_Door_14
+  - first:
+      213: -5376783078710217523
+    second: Open_Door_15
+  - first:
+      213: 2742563151267880501
+    second: Open_Door_16
+  - first:
+      213: -7991578243423421983
+    second: Open_Door_17
+  - first:
+      213: -8844472851987082322
+    second: Open_Door_18
+  - first:
+      213: -8523635434712435249
+    second: Open_Door_19
+  - first:
+      213: -60634563275656092
+    second: Open_Door_20
+  - first:
+      213: -2534443911856942839
+    second: Open_Door_21
+  - first:
+      213: 4212005922950186564
+    second: Open_Door_22
+  - first:
+      213: -4764929125718578763
+    second: Open_Door_23
+  - first:
+      213: -1988269846833812749
+    second: Open_Door_24
+  - first:
+      213: 7530978155557456619
+    second: Open_Door_25
+  - first:
+      213: -7254078130759574934
+    second: Open_Door_26
+  - first:
+      213: -3345175163884508960
+    second: Open_Door_27
+  - first:
+      213: 6441005382293906651
+    second: Open_Door_28
+  - first:
+      213: 8809893353087729179
+    second: Open_Door_29
+  - first:
+      213: -1412164168611122639
+    second: Open_Door_30
+  - first:
+      213: -1177584470565682073
+    second: Open_Door_31
+  - first:
+      213: -4695555207082138842
+    second: Open_Door_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Open_Door_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 23
+        width: 1095
+        height: 968
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17123329ca2ec1a0800000000000000
+      internalID: -6787440545033480418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_1
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 971
+        width: 186
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95d1e6753bec4a0800000000000000
+      internalID: -6571117618196030988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 970
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0ef823083ff3220800000000000000
+      internalID: 2467958852751974620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_3
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 935
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0368813c135820d30800000000000000
+      internalID: 4396222635040081456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 939
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d00e9225f73b2f0800000000000000
+      internalID: -958282304833188548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_5
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 947
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d938ab8f205ede760800000000000000
+      internalID: 7488893556312671133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_6
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 931
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13704f26a99ac9cf0800000000000000
+      internalID: -244133799234631887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 795
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb8f15c370c09940800000000000000
+      internalID: 5300948364876024774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_8
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 648
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8846de4a017c661b0800000000000000
+      internalID: -5663620607071394680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_9
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 650
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0201b810ab5f429d0800000000000000
+      internalID: -2799842889078992864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_10
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 617
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb113261d9b5cad0800000000000000
+      internalID: -2682533694082573342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_11
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 632
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2dec5f563533700800000000000000
+      internalID: 518850079458513581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_12
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 615
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e729c752a072fb0800000000000000
+      internalID: -4672754932253557156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_13
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 602
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ee3d75d953f0fd0800000000000000
+      internalID: -2373619528701317601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_14
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 593
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577089ad831a80860800000000000000
+      internalID: 7496418845315827573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_15
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 530
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4752ff644d165b0800000000000000
+      internalID: -5376783078710217523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_16
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 535
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ed565c7aa8f0620800000000000000
+      internalID: 2742563151267880501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_17
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 547
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9b106cde5381190800000000000000
+      internalID: -7991578243423421983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_18
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 397
+        width: 44
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea359b71dce124580800000000000000
+      internalID: -8844472851987082322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_19
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc578077bb6f5b980800000000000000
+      internalID: -8523635434712435249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_20
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 339
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464f7da9f25982ff0800000000000000
+      internalID: -60634563275656092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_21
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 329
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9019d92b0b8d3dcd0800000000000000
+      internalID: -2534443911856942839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_22
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 170
+        width: 124
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446894d121d047a30800000000000000
+      internalID: 4212005922950186564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_23
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 221
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9a1a1b4329fddb0800000000000000
+      internalID: -4764929125718578763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_24
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 240
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faa9ddcb1f3864e0800000000000000
+      internalID: -1988269846833812749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_25
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 222
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea8a3d4bb8638860800000000000000
+      internalID: 7530978155557456619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_26
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 208
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a5523bf56545b90800000000000000
+      internalID: -7254078130759574934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 182
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8643579ec8391d0800000000000000
+      internalID: -3345175163884508960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_28
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 208
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4e100f44c036950800000000000000
+      internalID: 6441005382293906651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_29
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 167
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e7edbe357034a70800000000000000
+      internalID: 8809893353087729179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_30
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 191
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132366dab2cf66ce0800000000000000
+      internalID: -1412164168611122639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_31
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 190
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7648ae2c92168afe0800000000000000
+      internalID: -1177584470565682073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_Door_32
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 176
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62322a2da6906deb0800000000000000
+      internalID: -4695555207082138842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Open_Door_0: -6787440545033480418
+      Open_Door_1: -6571117618196030988
+      Open_Door_10: -2682533694082573342
+      Open_Door_11: 518850079458513581
+      Open_Door_12: -4672754932253557156
+      Open_Door_13: -2373619528701317601
+      Open_Door_14: 7496418845315827573
+      Open_Door_15: -5376783078710217523
+      Open_Door_16: 2742563151267880501
+      Open_Door_17: -7991578243423421983
+      Open_Door_18: -8844472851987082322
+      Open_Door_19: -8523635434712435249
+      Open_Door_2: 2467958852751974620
+      Open_Door_20: -60634563275656092
+      Open_Door_21: -2534443911856942839
+      Open_Door_22: 4212005922950186564
+      Open_Door_23: -4764929125718578763
+      Open_Door_24: -1988269846833812749
+      Open_Door_25: 7530978155557456619
+      Open_Door_26: -7254078130759574934
+      Open_Door_27: -3345175163884508960
+      Open_Door_28: 6441005382293906651
+      Open_Door_29: 8809893353087729179
+      Open_Door_3: 4396222635040081456
+      Open_Door_30: -1412164168611122639
+      Open_Door_31: -1177584470565682073
+      Open_Door_32: -4695555207082138842
+      Open_Door_4: -958282304833188548
+      Open_Door_5: 7488893556312671133
+      Open_Door_6: -244133799234631887
+      Open_Door_7: 5300948364876024774
+      Open_Door_8: -5663620607071394680
+      Open_Door_9: -2799842889078992864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,294 @@
+fileFormatVersion: 2
+guid: dae3d51ec1c2319439a972b5701362ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8350859539569876115
+    second: CorruptionAltar_0
+  - first:
+      213: -4848858673543888795
+    second: CorruptionAltar_1
+  - first:
+      213: -7444308603815329654
+    second: CorruptionAltar_2
+  - first:
+      213: 3593466305162003377
+    second: CorruptionAltar_3
+  - first:
+      213: -8789321460773020580
+    second: CorruptionAltar_4
+  - first:
+      213: -1484737684370066705
+    second: CorruptionAltar_5
+  - first:
+      213: 5282875643835608733
+    second: CorruptionAltar_6
+  - first:
+      213: 3271942849232014462
+    second: CorruptionAltar_7
+  - first:
+      213: -9048417848934681454
+    second: CorruptionAltar_8
+  - first:
+      213: 224129823159109592
+    second: CorruptionAltar_9
+  - first:
+      213: -8281188900259528797
+    second: CorruptionAltar_10
+  - first:
+      213: 1683457735166552508
+    second: CorruptionAltar_11
+  - first:
+      213: 7119938847586290612
+    second: CorruptionAltar_12
+  - first:
+      213: 7142278328960673749
+    second: CorruptionAltar_13
+  - first:
+      213: -1767933248378397672
+    second: CorruptionAltar_14
+  - first:
+      213: -193805303156597522
+    second: CorruptionAltar_15
+  - first:
+      213: -5744529102723777211
+    second: CorruptionAltar_16
+  - first:
+      213: -6886009373124664330
+    second: CorruptionAltar_17
+  - first:
+      213: -8070792051864558726
+    second: CorruptionAltar_18
+  - first:
+      213: -6811513493568726550
+    second: CorruptionAltar_19
+  - first:
+      213: -3726742153157132636
+    second: CorruptionAltar_20
+  - first:
+      213: 6659600235026164123
+    second: CorruptionAltar_21
+  - first:
+      213: 7433266296725479725
+    second: CorruptionAltar_22
+  - first:
+      213: -4026355334710455789
+    second: CorruptionAltar_23
+  - first:
+      213: -4383943110801644098
+    second: CorruptionAltar_24
+  - first:
+      213: 8999339450901314371
+    second: CorruptionAltar_25
+  - first:
+      213: 5917947020260525134
+    second: CorruptionAltar_26
+  - first:
+      213: -1995623762928541385
+    second: CorruptionAltar_27
+  - first:
+      213: -5727686866311866183
+    second: CorruptionAltar_28
+  - first:
+      213: -1572015486332686536
+    second: CorruptionAltar_29
+  - first:
+      213: -8534967894302235871
+    second: CorruptionAltar_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CorruptionAltar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6361c65e79cb1c80800000000000000
+      internalID: -8350859539569876115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptionAltar_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560485d0ab465bcb0800000000000000
+      internalID: -4848858673543888795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorruptionAltar_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80043734c080b890800000000000000
+      internalID: -7444308603815329654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7ee608895654e724ea07be6fdc93e1d6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CorruptionAltar_0: -8350859539569876115
+      CorruptionAltar_1: -4848858673543888795
+      CorruptionAltar_2: -7444308603815329654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -2,36 +2,42 @@ using UnityEngine;
 
 public class Door : MonoBehaviour
 {
+    [Header("문 설정")]
+    public bool startOpen = false;
+
+    [Header("문 상태")]
+    public bool isOpen = false;
+
+    [Header("문 이미지")]
+    public Sprite closedDoorSprite;
+    public Sprite openDoorSprite;
+
     [Header("이동 설정")]
     public Transform targetPoint;
 
-    private Collider2D doorCollider;
-    private SpriteRenderer spriteRenderer;
+    [Header("도착할 방 BGM")]
+    public RoomBGMType destinationBGM =
+        RoomBGMType.Combat;
 
-    private bool isOpen = false;
+    private BoxCollider2D doorCollider;
+    private SpriteRenderer spriteRenderer;
 
     void Awake()
     {
-        doorCollider = GetComponent<Collider2D>();
+        doorCollider = GetComponent<BoxCollider2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
-    public void CloseDoor()
+    void Start()
     {
-        isOpen = false;
-
-        if (doorCollider != null)
+        if (startOpen)
         {
-            doorCollider.isTrigger = false;
-            doorCollider.enabled = true;
+            OpenDoor();
         }
-
-        if (spriteRenderer != null)
+        else
         {
-            spriteRenderer.color = Color.red;
+            CloseDoor();
         }
-
-        Debug.Log("문 닫힘");
     }
 
     public void OpenDoor()
@@ -40,32 +46,59 @@ public class Door : MonoBehaviour
 
         if (doorCollider != null)
         {
-            doorCollider.isTrigger = true;
             doorCollider.enabled = true;
+            doorCollider.isTrigger = true;
         }
 
-        if (spriteRenderer != null)
+        if (spriteRenderer != null &&
+            openDoorSprite != null)
         {
-            spriteRenderer.color = Color.green;
+            spriteRenderer.sprite = openDoorSprite;
+        }
+    }
+
+    public void CloseDoor()
+    {
+        isOpen = false;
+
+        if (doorCollider != null)
+        {
+            doorCollider.enabled = true;
+            doorCollider.isTrigger = false;
         }
 
-        Debug.Log("문 열림");
+        if (spriteRenderer != null &&
+            closedDoorSprite != null)
+        {
+            spriteRenderer.sprite = closedDoorSprite;
+        }
     }
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (!isOpen) return;
+        if (!isOpen)
+            return;
 
-        if (collision.CompareTag("Player"))
+        if (!collision.CompareTag("Player"))
+            return;
+
+        if (targetPoint == null)
         {
-            if (targetPoint != null)
-            {
-                collision.transform.position = targetPoint.position;
-            }
-            else
-            {
-                Debug.LogWarning("Door의 Target Point가 연결되지 않았습니다.");
-            }
+            Debug.LogWarning(
+                gameObject.name +
+                ": Target Point가 연결되지 않았습니다."
+            );
+            return;
+        }
+
+        collision.transform.position =
+            targetPoint.position;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayRoomBGM(
+                destinationBGM
+            );
         }
     }
 }
